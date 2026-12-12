@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Atharva%E2%80%99s%20Neon%20Data%20Engineering%20README.png" width="100%" />
+</p>
+
 # Hey, I'm Atharva 👋
 
 ### Data Engineer | AWS | Databricks | PySpark
