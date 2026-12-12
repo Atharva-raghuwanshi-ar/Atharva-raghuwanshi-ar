@@ -72,8 +72,16 @@ Currently focused on building hands-on projects around modern data engineering a
 
 ### 🌐 Connect With Me
 
-- **Portfolio:** https://atharva-portfolio-eosin.vercel.app/
-- **GitHub:** https://github.com/Atharva-raghuwanshi-ar
-- **Linkedin:** linkedin.com/in/atharva-raghuwanshi-534560236
+<p align="center">
+  <a href="https://github.com/Atharva-raghuwanshi-ar">
+    <img src="https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://atharva-portfolio-eosin.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/atharva-raghuwanshi-534560236">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 Always learning. Always building. 🚀
