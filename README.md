@@ -74,5 +74,6 @@ Currently focused on building hands-on projects around modern data engineering a
 
 - **Portfolio:** https://atharva-portfolio-eosin.vercel.app/
 - **GitHub:** https://github.com/Atharva-raghuwanshi-ar
+- **Linkedin:** linkedin.com/in/atharva-raghuwanshi-534560236
 
 Always learning. Always building. 🚀
