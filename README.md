@@ -37,23 +37,14 @@ Currently focused on building hands-on projects around modern data engineering a
   dbt transformations, Airflow orchestration and AWS S3 exports.
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/Neon-PostgreSQL-00A884?style=flat-square" />
-  <img src="https://img.shields.io/badge/Databricks-Lakehouse-FF3621?style=flat-square" />
-  <img src="https://img.shields.io/badge/PySpark-Processing-555555?style=flat-square" />
-  <img src="https://img.shields.io/badge/Delta_Lake-Storage-555555?style=flat-square" />
-  <img src="https://img.shields.io/badge/dbt-Transformations-FF694B?style=flat-square" />
-  <img src="https://img.shields.io/badge/Airflow-Orchestration-017CEE?style=flat-square" />
-  <img src="https://img.shields.io/badge/AWS_S3-Cloud_Storage-FF9900?style=flat-square" />
-</p>
+**Tech Stack:** Neon | PostgreSQL | Databricks | PySpark | Delta Lake | dbt | Apache Airflow | AWS S3
 
 <p>
-  <a href="https://github.com/Atharva-raghuwanshi-ar/Data-Forge">
-    <img src="https://img.shields.io/badge/⚡_EXPLORE_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://atharva-portfolio-eosin.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
+  <strong>
+    <a href="https://github.com/Atharva-raghuwanshi-ar/Data-Forge">↗ Explore Project</a>
+    &nbsp; · &nbsp;
+    <a href="https://atharva-portfolio-eosin.vercel.app/">↗ Live Portfolio</a>
+  </strong>
 </p>
 
 
@@ -66,26 +57,19 @@ Currently focused on building hands-on projects around modern data engineering a
 
 ### 🏅 Certifications
 
-<p>
-  <a href="https://www.credly.com/badges/92539955-9592-4489-8d2e-f1c82e43fcba/public_url">
-    <img src="https://img.shields.io/badge/AWS_CERTIFIED_DATA_ENGINEER-VERIFY_CREDENTIAL-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  </a>
-</p>
+- **AWS Certified Data Engineer – Associate** · [Verify Credential ↗](https://www.credly.com/badges/92539955-9592-4489-8d2e-f1c82e43fcba/public_url)
 
 ---
 
 ### 🌐 Connect With Me
 
-<p align="left">
-  <a href="https://github.com/Atharva-raghuwanshi-ar">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://atharva-portfolio-eosin.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/atharva-raghuwanshi-534560236">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+<p>
+  <a href="https://github.com/Atharva-raghuwanshi-ar">GitHub</a>
+  &nbsp; · &nbsp;
+  <a href="https://atharva-portfolio-eosin.vercel.app/">Portfolio</a>
+  &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/atharva-raghuwanshi-534560236">LinkedIn</a>
 </p>
+
 
 Always learning. Always building. 🚀
