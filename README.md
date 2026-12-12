@@ -28,12 +28,34 @@ Currently focused on building hands-on projects around modern data engineering a
 
 ### 🚀 Featured Projects
 
-**DataForge — End-to-End Data Engineering Pipeline**
 
-- Built using Databricks, PySpark, Delta Lake and dbt.
-- Incremental ingestion with watermark-based processing.
-- Idempotent loads and MERGE-based UPSERT operations.
-- Medallion architecture with Bronze and Silver layers.
+<h3>🚀 DataForge — End-to-End Data Engineering Pipeline</h3>
+
+<p>
+  Built an end-to-end lakehouse pipeline featuring incremental ingestion,
+  watermark-based processing, idempotent loading, Delta Lake MERGE,
+  dbt transformations, Airflow orchestration and AWS S3 exports.
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Neon-PostgreSQL-00E699?style=flat-square" />
+  <img src="https://img.shields.io/badge/Databricks-Lakehouse-FF3621?style=flat-square" />
+  <img src="https://img.shields.io/badge/PySpark-Data%20Processing-E25A1C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Delta%20Lake-Storage-003366?style=flat-square" />
+  <img src="https://img.shields.io/badge/dbt-Transformations-FF694B?style=flat-square" />
+  <img src="https://img.shields.io/badge/Airflow-Orchestration-017CEE?style=flat-square" />
+  <img src="https://img.shields.io/badge/AWS%20S3-Cloud%20Storage-FF9900?style=flat-square" />
+</p>
+
+<p>
+  <a href="https://github.com/Atharva-raghuwanshi-ar/Data-Forge">
+    <img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://atharva-portfolio-eosin.vercel.app/">
+    <img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
 
 **Production Monitoring & Automation**
 
