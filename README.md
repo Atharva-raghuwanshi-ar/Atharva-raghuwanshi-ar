@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hey, I'm Atharva 👋
 
-<!--
-**Atharva-raghuwanshi-ar/Atharva-raghuwanshi-ar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Engineer | AWS | Databricks | PySpark
 
-Here are some ideas to get you started:
+I'm an aspiring Data Engineer passionate about building scalable data pipelines, working with distributed processing and solving real-world data problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on building hands-on projects around modern data engineering architectures.
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages:** Python, SQL
+
+**Data Engineering:** Apache Spark, PySpark, Delta Lake, dbt
+
+**Cloud & Platforms:** AWS, Databricks
+
+**Orchestration & Streaming:** Apache Airflow, Kafka
+
+**Tools:** Git, GitHub, VS Code
+
+---
+
+### 🚀 Featured Projects
+
+**DataForge — End-to-End Data Engineering Pipeline**
+
+- Built using Databricks, PySpark, Delta Lake and dbt.
+- Incremental ingestion with watermark-based processing.
+- Idempotent loads and MERGE-based UPSERT operations.
+- Medallion architecture with Bronze and Silver layers.
+
+**Production Monitoring & Automation**
+
+- Experience with production monitoring and incident workflows.
+- Worked with ServiceNow, Dynatrace and Kibana.
+
+---
+
+### 🏅 Certifications
+
+- AWS Certified Data Engineer – Associate
+
+---
+
+### 🌐 Connect With Me
+
+- **Portfolio:** https://atharva-portfolio-eosin.vercel.app/
+- **GitHub:** https://github.com/Atharva-raghuwanshi-ar
+
+Always learning. Always building. 🚀
