@@ -38,21 +38,21 @@ Currently focused on building hands-on projects around modern data engineering a
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Neon-PostgreSQL-00E699?style=flat-square" />
+  <img src="https://img.shields.io/badge/Neon-PostgreSQL-00A884?style=flat-square" />
   <img src="https://img.shields.io/badge/Databricks-Lakehouse-FF3621?style=flat-square" />
-  <img src="https://img.shields.io/badge/PySpark-Data%20Processing-E25A1C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Delta%20Lake-Storage-003366?style=flat-square" />
+  <img src="https://img.shields.io/badge/PySpark-Processing-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/Delta_Lake-Storage-555555?style=flat-square" />
   <img src="https://img.shields.io/badge/dbt-Transformations-FF694B?style=flat-square" />
   <img src="https://img.shields.io/badge/Airflow-Orchestration-017CEE?style=flat-square" />
-  <img src="https://img.shields.io/badge/AWS%20S3-Cloud%20Storage-FF9900?style=flat-square" />
+  <img src="https://img.shields.io/badge/AWS_S3-Cloud_Storage-FF9900?style=flat-square" />
 </p>
 
 <p>
   <a href="https://github.com/Atharva-raghuwanshi-ar/Data-Forge">
-    <img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/⚡_EXPLORE_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://atharva-portfolio-eosin.vercel.app/">
-    <img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
 
@@ -66,21 +66,25 @@ Currently focused on building hands-on projects around modern data engineering a
 
 ### 🏅 Certifications
 
-- AWS Certified Data Engineer – Associate
+<p>
+  <a href="https://www.credly.com/badges/92539955-9592-4489-8d2e-f1c82e43fcba/public_url">
+    <img src="https://img.shields.io/badge/AWS_CERTIFIED_DATA_ENGINEER-VERIFY_CREDENTIAL-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ### 🌐 Connect With Me
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/Atharva-raghuwanshi-ar">
-    <img src="https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://atharva-portfolio-eosin.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/atharva-raghuwanshi-534560236">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
